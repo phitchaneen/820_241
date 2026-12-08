@@ -1,14 +1,198 @@
-
-HTML example
 <!DOCTYPE html>
-<html>
+<html lang="th">
 <head>
-<title>HTML Tutorial</title>
+  <meta charset="UTF-8">
+  <title>ข้อมูลสมาชิก</title>
 </head>
-<body>
+<body bgcolor="LightGray">
+  <center>
+    <table border="1" cellpadding="10" cellspacing="0" width="750" bgcolor="White">
+      <tr>
+        <td align="center">
+          <b>TTM Card</b> &nbsp;&nbsp;|&nbsp;&nbsp;
+          <b>ข้อมูลสมาชิก</b> &nbsp;&nbsp;|&nbsp;&nbsp;
+          ประวัติการสั่งซื้อ &nbsp;&nbsp;|&nbsp;&nbsp;
+          ข้อมูลผู้ร่วมเดินทาง(รถทัวร์)
+        </td>
+      </tr>
+    </table>
+    <br>
 
-<h1>This is a heading</h1>
-<p>This is a paragraph.</p>
+    <form>
+      <table border="1" cellpadding="8" cellspacing="0" width="750" bgcolor="White">
+        <tr>
+          <td colspan="2" bgcolor="#f2dede"><b>ข้อมูลสมาชิก</b></td>
+        </tr>
+        <tr>
+          <td width="50%">
+            <label for="email"><b>ชื่อผู้ใช้ (อีเมล เท่านั้น) *</b></label><br><br>
+            <input type="email" id="email" name="email" size="35">
+          </td>
+          <td width="50%">
+            <label for="password"><b>รหัสผ่าน *</b></label><br><br>
+            <input type="password" id="password" name="password" size="35">
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="confirm_password"><b>ยืนยันรหัสผ่าน *</b></label><br><br>
+            <input type="password" id="confirm_password" name="confirm_password" size="35">
+          </td>
+          <td>
+            <label for="idcard"><b>เลขประจำตัว *</b> (เลขประจำตัวประชาชน)</label><br><br>
+            <input type="radio" id="id_card" name="id_type" value="บัตรประชาชน">
+            <label for="id_card">บัตรประชาชน</label>
+            &nbsp;&nbsp;&nbsp;
+            <input type="radio" id="passport" name="id_type" value="หนังสือเดินทาง" checked>
+            <label for="passport">หนังสือเดินทางหรืออื่นๆ</label><br><br>
+            <input type="text" id="idcard" name="idcard" value="1" size="35">
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="fname"><b>ชื่อ *</b></label><br>
+            <font color="red" size="2">โปรดระบุ ชื่อ-นามสกุล ที่ตรงกับบัตรประชาชน</font><br><br>
+            <input type="text" id="fname" name="fname" size="35">
+          </td>
+          <td>
+            <label for="lname"><b>นามสกุล *</b></label><br><br>
+            <input type="text" id="lname" name="lname" size="35">
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="birthday"><b>วันเกิด *</b></label><br><br>
+            <input type="date" id="birthday" name="birthday">
+          </td>
+          <td>
+            <b>เพศ *</b><br><br>
+            <input type="radio" id="male" name="gender" value="ชาย">
+            <label for="male">ชาย</label>
+            &nbsp;&nbsp;&nbsp;
+            <input type="radio" id="female" name="gender" value="หญิง" checked>
+            <label for="female">หญิง</label>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <label for="address"><b>ที่อยู่ *</b></label>
+            <font color="red" size="2">(บ้านเลขที่,ห้องเลขที่,ชื่ออาคารหรือชื่อหมู่บ้าน,ซอย,ถนน,แขวง)</font><br><br>
+            <input type="text" id="address" name="address" size="65">
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="country"><b>ประเทศ *</b></label><br><br>
+            <select id="country" name="country">
+              <option value="ไทย" selected>ไทย</option>
+              <option value="อื่นๆ">อื่นๆ</option>
+            </select>
+          </td>
+          <td>
+            <label for="province"><b>จังหวัด *</b></label><br><br>
+            <select id="province" name="province">
+              <option value="">------------------</option>
+              <option value="กรุงเทพมหานคร">กรุงเทพมหานคร</option>
+              <option value="เชียงใหม่">เชียงใหม่</option>
+              <option value="ชลบุรี">ชลบุรี</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="district"><b>อำเภอ *</b></label><br><br>
+            <select id="district" name="district">
+              <option value="">------------------</option>
+              <option value="อำเภอ 1">อำเภอ 1</option>
+              <option value="อำเภอ 2">อำเภอ 2</option>
+            </select>
+          </td>
+          <td>
+            <label for="zipcode"><b>รหัสไปรษณีย์ *</b></label><br><br>
+            <input type="text" id="zipcode" name="zipcode" size="15">
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="mobile"><b>โทรศัพท์มือถือ *</b></label><br><br>
+            <input type="text" id="mobile" name="mobile" size="30"><br>
+            <font color="red" size="2">(ประเทศไทย ตัวอย่างเช่น 66-81-111XXXX)</font>
+          </td>
+          <td>
+            <label for="phone"><b>หมายเลขโทรศัพท์</b></label><br><br>
+            <input type="text" id="phone" name="phone" value="66-" size="25"><br>
+            <font color="red" size="2">(กรุงเทพฯ ตัวอย่างเช่น 66-2-111XXXX)</font><br><br>
+            <label for="ext">เบอร์ต่อ :</label>
+            <input type="text" id="ext" name="ext" size="12">
+          </td>
+        </tr>
+      </table>
+      <br>
 
+      <table border="1" cellpadding="8" cellspacing="0" width="750" bgcolor="White">
+        <tr>
+          <td colspan="2" bgcolor="#f2dede"><b>ข้อมูลแบบสอบถาม</b></td>
+        </tr>
+        <tr>
+          <td width="50%">
+            <label for="status"><b>สถานะภาพ</b></label><br><br>
+            <select id="status" name="status">
+              <option value="">------------------</option>
+              <option value="โสด">โสด</option>
+              <option value="สมรส">สมรส</option>
+            </select>
+          </td>
+          <td width="50%">
+            <label for="children"><b>จำนวนบุตร</b></label><br><br>
+            <input type="number" id="children" name="children" value="0">
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="income"><b>รายได้รวมทั้งครอบครัว/เดือน</b></label><br><br>
+            <select id="income" name="income">
+              <option value="">------------------</option>
+              <option value="ต่ำกว่า 15,000">ต่ำกว่า 15,000</option>
+              <option value="15,000 - 30,000">15,000 - 30,000</option>
+              <option value="มากกว่า 30,000">มากกว่า 30,000</option>
+            </select>
+          </td>
+          <td>
+            <label for="career"><b>อาชีพ</b></label><br><br>
+            <select id="career" name="career">
+              <option value="">------------------</option>
+              <option value="พนักงานบริษัท">พนักงานบริษัท</option>
+              <option value="นักศึกษา">นักศึกษา</option>
+              <option value="อื่นๆ">อื่นๆ</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="position"><b>ตำแหน่ง</b></label><br><br>
+            <input type="text" id="position" name="position" size="30">
+          </td>
+          <td>
+            <label for="education"><b>ระดับการศึกษา</b></label><br><br>
+            <select id="education" name="education">
+              <option value="">------------------</option>
+              <option value="ปริญญาตรี">ปริญญาตรี</option>
+              <option value="สูงกว่าปริญญาตรี">สูงกว่าปริญญาตรี</option>
+            </select>
+          </td>
+        </tr>
+      </table>
+      <br>
+
+      <font color="red" size="2">
+        * โปรดกรอกแบบฟอร์มสมัครสมาชิกตามความเป็นจริง ข้อมูลเหล่านี้จะใช้ในการรักษาสิทธิ์ของท่านในการเข้าชมงานแสดง
+      </font><br><br>
+
+      <input type="submit" value="Submit">
+    </form>
+  </center>
 </body>
 </html>
+```[cite: 1, 2, 3]
+
+อันนี้มีแค่แท็ก HTML พื้นฐานล้วน ๆ เลยครับ ลองเอาไปรันดูได้เลย ถ้าอาจารย์สั่งให้เพิ่มหรือลดช่องไหนบอกเพิ่มได้ครับ
